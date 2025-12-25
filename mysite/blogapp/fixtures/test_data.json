@@ -1,0 +1,31 @@
+[
+    {
+        "model": "blogapp.author",
+        "pk": 1,
+        "fields": {
+            "name": "John Admin",
+            "bio": "Our Djangoapp admin"
+        }
+    },
+    {
+        "model": "blogapp.category",
+        "pk": 1,
+        "fields": {"name": "Python"}
+    },
+    {
+        "model": "blogapp.tag",
+        "pk": 1,
+        "fields": {"name": "Django"}
+    },
+    {
+        "model": "blogapp.article",
+        "pk": 1,
+        "fields": {
+            "title": "First Article",
+            "content": "New content may be here",
+            "pub_date": "2025-12-19T10:00:00Z",
+            "author": 1,
+            "category": 1
+        }
+    }
+]

@@ -1,0 +1,61 @@
+{% extends 'shopapp/base.html' %}
+
+{% load i18n %}
+
+{% block title %}
+    {% translate "Product" %} #{{ product.pk }} {% translate "details" %}
+{% endblock %}
+
+{% block body %}
+    <h1>{% translate "Product" %} <strong>{{ product.name }}</strong></h1>
+    <div>
+        <div>{% translate "Description" %}: <em>{{ product.description }}</em></div>
+        <div>{% translate "Price" %}: {{ product.price }}</div>
+
+        {% blocktranslate %}
+        <div>Discount: {{ product.discount }}</div>
+        <div>Archived: {{ product.archived }}</div>
+        <div>Created by: {{ product.created_by.username }}</div>
+        {% endblocktranslate %}
+
+        {% if product.preview %}
+            <img src="{{ product.preview.url }}" alt="{% translate "Product preview" %}">
+        {% endif %}
+
+        <h3>{% translate "Images" %}:</h3>
+        <div>
+        {% blocktranslate count images_count=product.images.all|length trimmed %}
+            {{ images_count }} picture
+            {% plural %}
+            {{ images_count }} pictures
+        {% endblocktranslate %}
+        </div>
+
+        <div>
+            {% for img in product.images.all %}
+                <div>
+                    <img src="{{ img.image.url }}" alt="{{ img.image.name }}">
+                    <div>{{ img.description }}</div>
+                </div>
+            {% empty %}
+                <div>{% translate "No images uploaded yet!" %}</div>
+            {% endfor %}
+        </div>
+    </div>
+
+    {% if user.is_superuser or perms.shopapp.change_product and product.created_by == user %}
+        <div>
+            <a href="{% url 'shopapp:product_update' pk=product.pk %}">{% translate "Update product" %}</a>
+        </div>
+    {% endif %}
+
+    {% if user.is_superuser or perms.shopapp.delete_product %}
+        <div>
+            <a href="{% url 'shopapp:product_delete' pk=product.pk %}">{% translate "Archive product" %}</a>
+        </div>
+    {% endif %}
+
+    <div>
+        <a href="{% url 'shopapp:products_list' %}">{% translate "Back to products list" %}</a>
+    </div>
+{% endblock %}

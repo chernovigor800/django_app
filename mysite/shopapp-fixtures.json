@@ -1,0 +1,237 @@
+[
+  {
+    "model": "shopapp.product",
+    "pk": 1,
+    "fields": {
+      "name": "Laptop (new)",
+      "description": "Lorem ipsum dolor sit amet NEW!!!",
+      "price": "2999.00",
+      "discount": 10,
+      "created_at": "2025-12-04T05:38:15.385Z",
+      "created_by": 1,
+      "archived": true
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 2,
+    "fields": {
+      "name": "Desktop",
+      "description": "It is very smart!",
+      "price": "2599.00",
+      "discount": 10,
+      "created_at": "2025-12-04T05:38:15.385Z",
+      "created_by": 1,
+      "archived": false
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 3,
+    "fields": {
+      "name": "Smartphone",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+      "price": "987.00",
+      "discount": 25,
+      "created_at": "2025-12-04T05:38:15.385Z",
+      "created_by": 1,
+      "archived": false
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 4,
+    "fields": {
+      "name": "Tablet",
+      "description": "Great tablet",
+      "price": "1234.00",
+      "discount": 0,
+      "created_at": "2025-12-07T11:18:09.514Z",
+      "created_by": 1,
+      "archived": false
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 6,
+    "fields": {
+      "name": "Phone 3",
+      "description": "good Phone 3",
+      "price": "999.42",
+      "discount": 12,
+      "created_at": "2025-12-07T14:00:16.028Z",
+      "created_by": 1,
+      "archived": true
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 7,
+    "fields": {
+      "name": "Tablet 2",
+      "description": "A new tablet",
+      "price": "1500.00",
+      "discount": 15,
+      "created_at": "2025-12-07T14:02:10.798Z",
+      "created_by": 1,
+      "archived": false
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 8,
+    "fields": {
+      "name": "Printer",
+      "description": "Best fast printer",
+      "price": "1000.00",
+      "discount": 40,
+      "created_at": "2025-12-07T16:18:59.965Z",
+      "created_by": 1,
+      "archived": false
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 10,
+    "fields": {
+      "name": "Xboxffffffff",
+      "description": "To play gamesssadda",
+      "price": "949.00",
+      "discount": 13,
+      "created_at": "2025-12-10T15:32:30.844Z",
+      "created_by": 1,
+      "archived": true
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 11,
+    "fields": {
+      "name": "NEW Desktop",
+      "description": "New desktop powerful",
+      "price": "3000.00",
+      "discount": 5,
+      "created_at": "2025-12-10T15:51:10.505Z",
+      "created_by": 1,
+      "archived": false
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 12,
+    "fields": {
+      "name": "TV",
+      "description": "New TV",
+      "price": "1500.00",
+      "discount": 5,
+      "created_at": "2025-12-12T13:33:47.353Z",
+      "created_by": 3,
+      "archived": false
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 13,
+    "fields": {
+      "name": "New TV",
+      "description": "Good TV good price",
+      "price": "2000.00",
+      "discount": 10,
+      "created_at": "2025-12-12T13:38:21.452Z",
+      "created_by": 2,
+      "archived": false
+    }
+  },
+  {
+    "model": "shopapp.order",
+    "pk": 1,
+    "fields": {
+      "delivery_adress": "ul Mira, d 900",
+      "promocode": "SALE123321",
+      "created_at": "2025-12-04T07:15:42.645Z",
+      "user": 1,
+      "products": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+      ]
+    }
+  },
+  {
+    "model": "shopapp.order",
+    "pk": 2,
+    "fields": {
+      "delivery_adress": "ul Mira, d 77",
+      "promocode": "77777",
+      "created_at": "2025-12-07T15:04:16.241Z",
+      "user": 1,
+      "products": [
+        6,
+        7
+      ]
+    }
+  },
+  {
+    "model": "shopapp.order",
+    "pk": 3,
+    "fields": {
+      "delivery_adress": "ul Karla Marksa, d 25",
+      "promocode": "SALEШТОРЫ",
+      "created_at": "2025-12-07T15:21:22.898Z",
+      "user": 1,
+      "products": [
+        6,
+        7
+      ]
+    }
+  },
+  {
+    "model": "shopapp.order",
+    "pk": 4,
+    "fields": {
+      "delivery_adress": "ul Truda, d 99",
+      "promocode": "%%%SALE%%%",
+      "created_at": "2025-12-07T15:58:26.826Z",
+      "user": 1,
+      "products": [
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "model": "shopapp.order",
+    "pk": 5,
+    "fields": {
+      "delivery_adress": "ul Lenina, d 69",
+      "promocode": "%PROMO%",
+      "created_at": "2025-12-07T16:26:17.030Z",
+      "user": 1,
+      "products": [
+        8
+      ]
+    }
+  },
+  {
+    "model": "shopapp.order",
+    "pk": 6,
+    "fields": {
+      "delivery_adress": "ul Marksa, d 105",
+      "promocode": "$$$$$ALE",
+      "created_at": "2025-12-10T14:12:53.027Z",
+      "user": 1,
+      "products": [
+        2,
+        3,
+        4,
+        7,
+        8,
+        11
+      ]
+    }
+  }
+]

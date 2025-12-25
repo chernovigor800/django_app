@@ -1,0 +1,1999 @@
+2025-12-20 11:19:02 [INFO] shopapp.views: Randering shop index
+2025-12-20 11:22:20 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/logging/mysite/mysite/settings.py changed, reloading.
+2025-12-20 11:22:21 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-20 11:43:17 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/logging/mysite/mysite/urls.py changed, reloading.
+2025-12-20 11:43:20 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-20 11:43:24 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-20 14:04:27 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-20 14:04:52 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-20 14:06:52 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/logging/mysite/shopapp/views.py changed, reloading.
+2025-12-20 14:06:54 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-20 14:06:57 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-20 14:07:16 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/logging/mysite/shopapp/views.py changed, reloading.
+2025-12-20 14:07:18 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-20 14:07:18 [ERROR] django.request: Internal Server Error: /en/shop/products/export/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/views/generic/base.py", line 144, in dispatch
+    return handler(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/logging/mysite/shopapp/views.py", line 250, in get
+    name = elem["nae"]
+           ~~~~^^^^^^^
+KeyError: 'nae'
+2025-12-20 14:09:47 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/logging/mysite/shopapp/views.py changed, reloading.
+2025-12-20 14:09:48 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-21 09:49:54 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-21 09:50:37 [INFO] shopapp.views: Randering shop index
+2025-12-21 09:51:35 [INFO] shopapp.views: Randering shop index
+2025-12-21 09:51:39 [ERROR] django.request: Internal Server Error: /media/avatars/user_2_avatar/avatar_1.jpeg
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/debug_toolbar/middleware.py", line 137, in __call__
+    response = toolbar.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/debug_toolbar/panels/__init__.py", line 230, in process_request
+    return self.get_response(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/debug_toolbar/panels/__init__.py", line 230, in process_request
+    return self.get_response(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/debug_toolbar/panels/timer.py", line 67, in process_request
+    return super().process_request(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/debug_toolbar/panels/__init__.py", line 230, in process_request
+    return self.get_response(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/debug_toolbar/panels/__init__.py", line 230, in process_request
+    return self.get_response(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/debug_toolbar/panels/headers.py", line 48, in process_request
+    return super().process_request(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/debug_toolbar/panels/__init__.py", line 230, in process_request
+    return self.get_response(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/debug_toolbar/panels/__init__.py", line 230, in process_request
+    return self.get_response(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/debug_toolbar/panels/__init__.py", line 230, in process_request
+    return self.get_response(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  [Previous line repeated 6 more times]
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/debug_toolbar/panels/profiling.py", line 163, in process_request
+    return self.profiler.runcall(super().process_request, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/cProfile.py", line 109, in runcall
+    self.enable()
+ValueError: Another profiling tool is already active
+2025-12-21 10:14:27 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/forms.py changed, reloading.
+2025-12-21 10:14:29 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-21 10:25:02 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/admin.py changed, reloading.
+2025-12-21 10:25:03 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-21 10:31:25 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/admin.py changed, reloading.
+2025-12-21 10:31:27 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-21 10:32:11 [ERROR] django.request: Internal Server Error: /en/admin/shopapp/product/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 220, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 74, in resolve_template
+    return get_template(template, using=self.using)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader.py", line 15, in get_template
+    return engine.get_template(template_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/backends/django.py", line 79, in get_template
+    return Template(self.engine.get_template(template_name), self)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/engine.py", line 177, in get_template
+    template, origin = self.find_template(template_name)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loaders/cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loaders/base.py", line 28, in get_template
+    return Template(
+           ^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 196, in compile_nodelist
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 518, in parse
+    raise self.error(token, e)
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 516, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 299, in do_extends
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 518, in parse
+    raise self.error(token, e)
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 516, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 234, in do_block
+    nodelist = parser.parse(("endblock",))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 518, in parse
+    raise self.error(token, e)
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 516, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/defaulttags.py", line 1421, in url
+    viewname = parser.compile_filter(bits[1])
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 609, in compile_filter
+    return FilterExpression(token, self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 710, in __init__
+    raise TemplateSyntaxError(
+django.template.exceptions.TemplateSyntaxError: Could not parse the remainder: ''admin:import_products_csv"' from ''admin:import_products_csv"'
+2025-12-21 10:32:14 [ERROR] django.request: Internal Server Error: /en/admin/shopapp/product/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 220, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 74, in resolve_template
+    return get_template(template, using=self.using)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader.py", line 15, in get_template
+    return engine.get_template(template_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/backends/django.py", line 79, in get_template
+    return Template(self.engine.get_template(template_name), self)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/engine.py", line 177, in get_template
+    template, origin = self.find_template(template_name)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loaders/cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loaders/base.py", line 28, in get_template
+    return Template(
+           ^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 196, in compile_nodelist
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 518, in parse
+    raise self.error(token, e)
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 516, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 299, in do_extends
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 518, in parse
+    raise self.error(token, e)
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 516, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 234, in do_block
+    nodelist = parser.parse(("endblock",))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 518, in parse
+    raise self.error(token, e)
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 516, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/defaulttags.py", line 1421, in url
+    viewname = parser.compile_filter(bits[1])
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 609, in compile_filter
+    return FilterExpression(token, self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 710, in __init__
+    raise TemplateSyntaxError(
+django.template.exceptions.TemplateSyntaxError: Could not parse the remainder: ''admin:import_products_csv"' from ''admin:import_products_csv"'
+2025-12-21 10:33:09 [ERROR] django.request: Internal Server Error: /en/admin/shopapp/product/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 220, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/backends/django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 171, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/test/utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/test/utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/test/utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/test/utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/defaulttags.py", line 480, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/urls/base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/urls/resolvers.py", line 831, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'import_products_csv' with keyword arguments '{'class': 'addlink'}' not found. 1 pattern(s) tried: ['en/admin/shopapp/product/import\\-products\\-csv/\\Z']
+2025-12-21 10:33:11 [ERROR] django.request: Internal Server Error: /en/admin/shopapp/product/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 220, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/backends/django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 171, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/test/utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/test/utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/test/utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/test/utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/defaulttags.py", line 480, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/urls/base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/urls/resolvers.py", line 831, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'import_products_csv' with keyword arguments '{'class': 'addlink'}' not found. 1 pattern(s) tried: ['en/admin/shopapp/product/import\\-products\\-csv/\\Z']
+2025-12-21 10:33:48 [ERROR] django.request: Internal Server Error: /en/admin/shopapp/product/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 220, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/backends/django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 171, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/test/utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/test/utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/test/utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/test/utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/defaulttags.py", line 480, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/urls/base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/urls/resolvers.py", line 831, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'import_products_csv' with keyword arguments '{'class': 'add_link'}' not found. 1 pattern(s) tried: ['en/admin/shopapp/product/import\\-products\\-csv/\\Z']
+2025-12-21 10:33:50 [ERROR] django.request: Internal Server Error: /en/admin/shopapp/product/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 220, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/backends/django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 171, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/test/utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/test/utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/test/utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/test/utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/defaulttags.py", line 480, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/urls/base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/urls/resolvers.py", line 831, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'import_products_csv' with keyword arguments '{'class': 'add_link'}' not found. 1 pattern(s) tried: ['en/admin/shopapp/product/import\\-products\\-csv/\\Z']
+2025-12-21 10:36:39 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-21 10:54:21 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/admin.py changed, reloading.
+2025-12-21 10:54:23 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-21 10:54:56 [ERROR] django.request: Internal Server Error: /en/admin/shopapp/product/import-products-csv/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/admin.py", line 101, in import_csv
+    Product(**row)
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/db/models/base.py", line 569, in __init__
+    raise TypeError(
+TypeError: Product() got unexpected keyword arguments: 'name,description,price,discount'
+2025-12-21 10:57:24 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/admin.py changed, reloading.
+2025-12-21 10:57:26 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-21 10:57:35 [ERROR] django.request: Internal Server Error: /en/admin/shopapp/product/import-products-csv/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/admin.py", line 101, in import_csv
+    Product(**row)
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/db/models/base.py", line 569, in __init__
+    raise TypeError(
+TypeError: Product() got unexpected keyword arguments: 'name,description_short,price,discount'
+2025-12-21 10:59:44 [ERROR] django.request: Internal Server Error: /en/admin/shopapp/product/import-products-csv/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/admin.py", line 101, in import_csv
+    Product(**row)
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/db/models/base.py", line 569, in __init__
+    raise TypeError(
+TypeError: Product() got unexpected keyword arguments: 'name,description_short,price,discount'
+2025-12-21 11:00:03 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-21 11:00:12 [ERROR] django.request: Internal Server Error: /en/admin/shopapp/product/import-products-csv/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/admin.py", line 101, in import_csv
+    Product(**row)
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/db/models/base.py", line 569, in __init__
+    raise TypeError(
+TypeError: Product() got unexpected keyword arguments: 'name,description_short,price,discount'
+2025-12-21 11:00:44 [ERROR] django.request: Internal Server Error: /en/admin/shopapp/product/import-products-csv/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/admin.py", line 101, in import_csv
+    Product(**row)
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/db/models/base.py", line 569, in __init__
+    raise TypeError(
+TypeError: Product() got unexpected keyword arguments: 'name,description,price,discount'
+2025-12-21 11:05:03 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/admin.py changed, reloading.
+2025-12-21 11:05:05 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-21 11:05:19 [ERROR] django.request: Internal Server Error: /en/admin/shopapp/product/import-products-csv/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/admin.py", line 104, in import_csv
+    name=row['name'],
+         ~~~^^^^^^^^
+KeyError: 'name'
+2025-12-21 11:08:28 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/admin.py changed, reloading.
+2025-12-21 11:08:30 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-21 11:33:12 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/admin.py changed, reloading.
+2025-12-21 11:33:14 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-21 11:49:18 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/views.py changed, reloading.
+2025-12-21 11:49:21 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-21 12:07:13 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/views.py changed, reloading.
+2025-12-21 12:07:16 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-21 12:17:07 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/admin.py changed, reloading.
+2025-12-21 12:17:09 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-21 12:18:58 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-21 12:49:58 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/common.py changed, reloading.
+2025-12-21 12:50:01 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-21 12:53:54 [WARNING] django.request: Method Not Allowed: /en/shop/api/products/upload_csv/
+2025-12-21 12:58:32 [ERROR] django.request: Internal Server Error: /en/shop/api/products/upload_csv/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/rest_framework/viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/views.py", line 113, in upload_csv
+    products = save_csv_products(
+               ^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/common.py", line 20, in save_csv_products
+    price=float(row['price']),
+          ^^^^^^^^^^^^^^^^^^^
+ValueError: could not convert string to float: 'a'
+2025-12-21 13:00:26 [ERROR] django.request: Internal Server Error: /en/shop/api/products/upload_csv/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/rest_framework/viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/views.py", line 113, in upload_csv
+    products = save_csv_products(
+               ^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/common.py", line 20, in save_csv_products
+    price=float(row['price']),
+          ^^^^^^^^^^^^^^^^^^^
+ValueError: could not convert string to float: 'a'
+2025-12-21 13:05:32 [ERROR] django.request: Internal Server Error: /en/shop/api/products/upload_csv/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/rest_framework/viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/views.py", line 113, in upload_csv
+    products = save_csv_products(
+               ^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/common.py", line 20, in save_csv_products
+    price=float(row['price']),
+          ^^^^^^^^^^^^^^^^^^^
+ValueError: could not convert string to float: 'a'
+2025-12-21 13:09:40 [ERROR] django.request: Internal Server Error: /en/shop/api/products/upload_csv/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/rest_framework/viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/views.py", line 113, in upload_csv
+    products = save_csv_products(
+               ^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/common.py", line 20, in save_csv_products
+    price=float(row['price']),
+          ^^^^^^^^^^^^^^^^^^^
+ValueError: could not convert string to float: 'a'
+2025-12-21 13:11:08 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/views.py changed, reloading.
+2025-12-21 13:11:11 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-21 13:12:22 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/common.py changed, reloading.
+2025-12-21 13:12:23 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-21 13:13:29 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/common.py changed, reloading.
+2025-12-21 13:13:32 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-21 13:13:49 [ERROR] django.request: Internal Server Error: /en/shop/api/products/upload_csv/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/rest_framework/viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/views.py", line 117, in upload_csv
+    count = save_csv_products(
+            ^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/common.py", line 16, in save_csv_products
+    price=Decimal(row['price']),  # ← Decimal вместо float!
+          ^^^^^^^^^^^^^^^^^^^^^
+decimal.InvalidOperation: [<class 'decimal.ConversionSyntax'>]
+2025-12-21 13:14:58 [ERROR] django.request: Internal Server Error: /en/shop/api/products/upload_csv/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/rest_framework/viewsets.py", line 125, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/views.py", line 117, in upload_csv
+    count = save_csv_products(
+            ^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/common.py", line 16, in save_csv_products
+    price=Decimal(row['price']),  # ← Decimal вместо float!
+          ^^^^^^^^^^^^^^^^^^^^^
+decimal.InvalidOperation: [<class 'decimal.ConversionSyntax'>]
+2025-12-21 13:16:27 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/common.py changed, reloading.
+2025-12-21 13:16:28 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-21 13:18:14 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/common.py changed, reloading.
+2025-12-21 13:18:16 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-21 15:41:46 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/views.py changed, reloading.
+2025-12-21 15:41:48 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-21 15:42:40 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/common.py changed, reloading.
+2025-12-21 15:42:41 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-21 15:42:57 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/common.py changed, reloading.
+2025-12-21 15:42:59 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-21 15:56:35 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/blogapp/models.py changed, reloading.
+2025-12-21 15:56:36 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-21 15:56:59 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-21 16:07:25 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-21 16:08:02 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-21 16:15:53 [ERROR] django.request: Internal Server Error: /blog/articles/1/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 220, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 72, in resolve_template
+    return select_template(template, using=self.using)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader.py", line 47, in select_template
+    raise TemplateDoesNotExist(", ".join(template_name_list), chain=chain)
+django.template.exceptions.TemplateDoesNotExist: blogapp/article_detail.html
+2025-12-21 16:19:27 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/blogapp/admin.py changed, reloading.
+2025-12-21 16:19:29 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-21 16:25:53 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-21 16:26:07 [WARNING] django.request: Not Found: /blog/
+2025-12-21 16:37:35 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/blogapp/views.py changed, reloading.
+2025-12-21 16:37:37 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-21 16:43:45 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-22 05:05:20 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-22 05:17:57 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/blogapp/models.py changed, reloading.
+2025-12-22 05:17:59 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-22 05:21:19 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/mysite/settings.py changed, reloading.
+2025-12-22 05:21:20 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-22 05:28:48 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/models.py changed, reloading.
+2025-12-22 05:28:49 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-22 05:39:13 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/urls.py changed, reloading.
+2025-12-22 05:39:14 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-22 05:44:39 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-22 05:45:47 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/sitemap.py changed, reloading.
+2025-12-22 05:45:48 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-22 05:46:13 [ERROR] django.request: Internal Server Error: /en/shop/products/latest/feed/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/urls/base.py", line 81, in reverse
+    extra, resolver = resolver.namespace_dict[ns]
+                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^
+KeyError: 'shopappapp'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/contrib/syndication/views.py", line 40, in __call__
+    feedgen = self.get_feed(obj, request)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/contrib/syndication/views.py", line 143, in get_feed
+    link = add_domain(current_site.domain, link, request.is_secure())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/contrib/syndication/views.py", line 17, in add_domain
+    if url.startswith("//"):
+       ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/utils/functional.py", line 187, in __wrapper__
+    result = func(*self._args, **self._kw)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/urls/base.py", line 92, in reverse
+    raise NoReverseMatch("%s is not a registered namespace" % key)
+django.urls.exceptions.NoReverseMatch: 'shopappapp' is not a registered namespace
+2025-12-22 05:46:58 [WARNING] django.request: Not Found: /
+2025-12-22 05:47:34 [WARNING] django.request: Not Found: /api/product/
+2025-12-22 05:47:43 [WARNING] django.request: Not Found: /shop/api/product/
+2025-12-22 05:54:40 [ERROR] django.request: Internal Server Error: /en/shop/products/latest/feed/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/urls/base.py", line 81, in reverse
+    extra, resolver = resolver.namespace_dict[ns]
+                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^
+KeyError: 'shopappapp'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/contrib/syndication/views.py", line 40, in __call__
+    feedgen = self.get_feed(obj, request)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/contrib/syndication/views.py", line 143, in get_feed
+    link = add_domain(current_site.domain, link, request.is_secure())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/contrib/syndication/views.py", line 17, in add_domain
+    if url.startswith("//"):
+       ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/utils/functional.py", line 187, in __wrapper__
+    result = func(*self._args, **self._kw)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/urls/base.py", line 92, in reverse
+    raise NoReverseMatch("%s is not a registered namespace" % key)
+django.urls.exceptions.NoReverseMatch: 'shopappapp' is not a registered namespace
+2025-12-22 05:55:26 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/views.py changed, reloading.
+2025-12-22 05:55:27 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-22 05:55:29 [ERROR] django.request: Internal Server Error: /en/shop/products/latest/feed/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/contrib/syndication/views.py", line 40, in __call__
+    feedgen = self.get_feed(obj, request)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/contrib/syndication/views.py", line 143, in get_feed
+    link = add_domain(current_site.domain, link, request.is_secure())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/contrib/syndication/views.py", line 17, in add_domain
+    if url.startswith("//"):
+       ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/utils/functional.py", line 187, in __wrapper__
+    result = func(*self._args, **self._kw)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/urls/base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/urls/resolvers.py", line 831, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'products' not found. 'products' is not a valid view function or pattern name.
+2025-12-22 05:55:31 [ERROR] django.request: Internal Server Error: /en/shop/products/latest/feed/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/contrib/syndication/views.py", line 40, in __call__
+    feedgen = self.get_feed(obj, request)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/contrib/syndication/views.py", line 143, in get_feed
+    link = add_domain(current_site.domain, link, request.is_secure())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/contrib/syndication/views.py", line 17, in add_domain
+    if url.startswith("//"):
+       ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/utils/functional.py", line 187, in __wrapper__
+    result = func(*self._args, **self._kw)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/urls/base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/urls/resolvers.py", line 831, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'products' not found. 'products' is not a valid view function or pattern name.
+2025-12-22 05:56:35 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/views.py changed, reloading.
+2025-12-22 05:56:39 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-22 06:07:56 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-22 06:09:07 [INFO] shopapp.views: Randering shop index
+2025-12-22 06:14:01 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-22 06:29:57 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/admin.py changed, reloading.
+2025-12-22 06:30:02 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-22 06:35:45 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/common.py changed, reloading.
+2025-12-22 06:35:47 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-22 06:43:28 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/admin.py changed, reloading.
+2025-12-22 06:43:31 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-22 06:50:41 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/common.py changed, reloading.
+2025-12-22 06:50:43 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-22 06:52:18 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/common.py changed, reloading.
+2025-12-22 06:52:19 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-22 06:53:54 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/common.py changed, reloading.
+2025-12-22 06:53:55 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-22 07:02:35 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/common.py changed, reloading.
+2025-12-22 07:02:37 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-22 07:04:58 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/common.py changed, reloading.
+2025-12-22 07:04:59 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-22 07:06:17 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/common.py changed, reloading.
+2025-12-22 07:06:19 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-22 07:07:25 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/common.py changed, reloading.
+2025-12-22 07:07:28 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-22 07:08:47 [WARNING] django.request: Method Not Allowed: /en/shop/api/orders/upload_orders_csv/
+2025-12-22 07:11:20 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/views.py changed, reloading.
+2025-12-22 07:11:23 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-22 07:13:33 [ERROR] django.request: Internal Server Error: /en/admin/shopapp/order/import-orders-csv/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/admin.py", line 152, in import_csv
+    self.message_user(request, f"Imported {len(orders_data)} orders form CSV")
+                                               ^^^^^^^^^^^
+NameError: name 'orders_data' is not defined
+2025-12-22 07:18:19 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/admin.py changed, reloading.
+2025-12-22 07:18:22 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-22 07:20:31 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/admin.py changed, reloading.
+2025-12-22 07:20:34 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-22 07:26:51 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-23 10:59:41 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-23 10:59:55 [WARNING] django.request: Not Found: /
+2025-12-23 11:02:18 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/admin.py changed, reloading.
+2025-12-23 11:02:19 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-23 11:02:47 [ERROR] django.request: Internal Server Error: /en/admin/shopapp/order/import-orders-csv/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/db/backends/base/base.py", line 303, in _commit
+    return self.connection.commit()
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.IntegrityError: FOREIGN KEY constraint failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/admin.py", line 150, in import_csv
+    orders_data = save_csv_orders(
+                  ^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/common.py", line 128, in save_csv_orders
+    OrderProduct.objects.bulk_create(order_products)
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/db/models/manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/db/models/query.py", line 805, in bulk_create
+    with transaction.atomic(using=self.db, savepoint=False):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/db/transaction.py", line 263, in __exit__
+    connection.commit()
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/utils/asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/db/backends/base/base.py", line 327, in commit
+    self._commit()
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/db/backends/base/base.py", line 302, in _commit
+    with debug_transaction(self, "COMMIT"), self.wrap_database_errors:
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/db/utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/db/backends/base/base.py", line 303, in _commit
+    return self.connection.commit()
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+django.db.utils.IntegrityError: FOREIGN KEY constraint failed
+2025-12-23 11:05:14 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/admin.py changed, reloading.
+2025-12-23 11:05:16 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-23 11:09:46 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/common.py changed, reloading.
+2025-12-23 11:09:48 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-23 11:10:58 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/common.py changed, reloading.
+2025-12-23 11:10:59 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-23 11:16:05 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/admin.py changed, reloading.
+2025-12-23 11:16:07 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-23 11:16:14 [ERROR] django.request: Internal Server Error: /en/admin/shopapp/order/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/contrib/admin/options.py", line 719, in wrapper
+    return self.admin_site.admin_view(view)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/utils/decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/utils/decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/views/decorators/cache.py", line 80, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/contrib/admin/sites.py", line 246, in inner
+    return view(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/utils/decorators.py", line 48, in _wrapper
+    return bound_method(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/utils/decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/utils/decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/contrib/admin/options.py", line 2163, in changelist_view
+    "selection_note": _("0 of %(cnt)s selected") % {"cnt": len(cl.result_list)},
+                                                           ^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/db/models/query.py", line 368, in __len__
+    self._fetch_all()
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/db/models/query.py", line 1956, in _fetch_all
+    self._prefetch_related_objects()
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/db/models/query.py", line 1330, in _prefetch_related_objects
+    prefetch_related_objects(self._result_cache, *self._prefetch_related_lookups)
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/db/models/query.py", line 2397, in prefetch_related_objects
+    raise ValueError(
+ValueError: 'products__id' does not resolve to an item that supports prefetching - this is an invalid parameter to prefetch_related().
+2025-12-23 11:16:16 [ERROR] django.request: Internal Server Error: /en/admin/shopapp/order/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/contrib/admin/options.py", line 719, in wrapper
+    return self.admin_site.admin_view(view)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/utils/decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/utils/decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/views/decorators/cache.py", line 80, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/contrib/admin/sites.py", line 246, in inner
+    return view(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/utils/decorators.py", line 48, in _wrapper
+    return bound_method(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/utils/decorators.py", line 192, in _view_wrapper
+    result = _process_exception(request, e)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/utils/decorators.py", line 190, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/contrib/admin/options.py", line 2163, in changelist_view
+    "selection_note": _("0 of %(cnt)s selected") % {"cnt": len(cl.result_list)},
+                                                           ^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/db/models/query.py", line 368, in __len__
+    self._fetch_all()
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/db/models/query.py", line 1956, in _fetch_all
+    self._prefetch_related_objects()
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/db/models/query.py", line 1330, in _prefetch_related_objects
+    prefetch_related_objects(self._result_cache, *self._prefetch_related_lookups)
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/db/models/query.py", line 2397, in prefetch_related_objects
+    raise ValueError(
+ValueError: 'products__id' does not resolve to an item that supports prefetching - this is an invalid parameter to prefetch_related().
+2025-12-23 11:17:26 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/admin.py changed, reloading.
+2025-12-23 11:17:27 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-23 11:18:03 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/admin.py changed, reloading.
+2025-12-23 11:18:04 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-23 11:18:13 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-23 11:22:24 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/common.py changed, reloading.
+2025-12-23 11:22:26 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-23 11:23:02 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/admin.py changed, reloading.
+2025-12-23 11:23:04 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-23 11:23:15 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-23 11:26:46 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/admin.py changed, reloading.
+2025-12-23 11:26:48 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-23 11:27:00 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-23 11:33:09 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/common.py changed, reloading.
+2025-12-23 11:33:12 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-23 11:34:58 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/admin.py changed, reloading.
+2025-12-23 11:35:08 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-23 11:39:59 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/admin.py changed, reloading.
+2025-12-23 11:40:03 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-23 11:40:20 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-23 11:54:50 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/common.py changed, reloading.
+2025-12-23 11:54:54 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-23 11:57:28 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/common.py changed, reloading.
+2025-12-23 11:57:29 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-23 11:58:34 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/import_export/mysite/shopapp/common.py changed, reloading.
+2025-12-23 11:58:35 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-23 17:04:37 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-23 17:06:44 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/Django_Cache/mysite/mysite/settings.py changed, reloading.
+2025-12-23 17:06:46 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-23 17:06:59 [INFO] shopapp.views: Randering shop index
+2025-12-23 17:08:10 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-23 17:11:32 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/Django_Cache/mysite/myauth/views.py changed, reloading.
+2025-12-23 17:11:33 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-23 17:13:10 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/Django_Cache/mysite/myauth/views.py changed, reloading.
+2025-12-23 17:13:11 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-23 17:15:30 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/Django_Cache/mysite/shopapp/urls.py changed, reloading.
+2025-12-23 17:15:31 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-23 17:15:36 [INFO] shopapp.views: Randering shop index
+2025-12-23 17:18:36 [INFO] shopapp.views: Randering shop index
+2025-12-23 17:23:15 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/Django_Cache/mysite/shopapp/views.py changed, reloading.
+2025-12-23 17:23:16 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-23 17:26:26 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/Django_Cache/mysite/shopapp/urls.py changed, reloading.
+2025-12-23 17:26:27 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-23 17:26:32 [INFO] shopapp.views: Randering shop index
+2025-12-23 17:30:25 [INFO] shopapp.views: Randering shop index
+2025-12-23 17:32:20 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/Django_Cache/mysite/shopapp/views.py changed, reloading.
+2025-12-23 17:32:22 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-23 17:32:24 [INFO] shopapp.views: Randering shop index
+2025-12-23 17:34:07 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/Django_Cache/mysite/shopapp/views.py changed, reloading.
+2025-12-23 17:34:08 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-23 17:34:09 [INFO] shopapp.views: Randering shop index
+2025-12-23 17:34:16 [INFO] shopapp.views: Randering shop index
+2025-12-23 17:34:19 [INFO] shopapp.views: Randering shop index
+2025-12-23 17:35:26 [INFO] shopapp.views: Randering shop index
+2025-12-23 17:35:29 [INFO] shopapp.views: Randering shop index
+2025-12-23 17:35:31 [INFO] shopapp.views: Randering shop index
+2025-12-23 17:35:34 [INFO] shopapp.views: Randering shop index
+2025-12-23 17:35:36 [INFO] shopapp.views: Randering shop index
+2025-12-23 17:45:38 [ERROR] django.request: Internal Server Error: /en/myauth/about-me/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 510, in parse
+    compile_func = self.tags[command]
+                   ~~~~~~~~~^^^^^^^^^
+KeyError: 'loadcache'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 220, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 72, in resolve_template
+    return select_template(template, using=self.using)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader.py", line 42, in select_template
+    return engine.get_template(template_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/backends/django.py", line 79, in get_template
+    return Template(self.engine.get_template(template_name), self)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/engine.py", line 177, in get_template
+    template, origin = self.find_template(template_name)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loaders/cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loaders/base.py", line 28, in get_template
+    return Template(
+           ^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 196, in compile_nodelist
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 518, in parse
+    raise self.error(token, e)
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 516, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 299, in do_extends
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 512, in parse
+    self.invalid_block_tag(token, command, parse_until)
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 577, in invalid_block_tag
+    raise self.error(
+django.template.exceptions.TemplateSyntaxError: Invalid block tag on line 2: 'loadcache'. Did you forget to register or load this tag?
+2025-12-23 17:45:45 [ERROR] django.request: Internal Server Error: /en/myauth/about-me/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 510, in parse
+    compile_func = self.tags[command]
+                   ~~~~~~~~~^^^^^^^^^
+KeyError: 'loadcache'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 220, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 72, in resolve_template
+    return select_template(template, using=self.using)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader.py", line 42, in select_template
+    return engine.get_template(template_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/backends/django.py", line 79, in get_template
+    return Template(self.engine.get_template(template_name), self)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/engine.py", line 177, in get_template
+    template, origin = self.find_template(template_name)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loaders/cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loaders/base.py", line 28, in get_template
+    return Template(
+           ^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 196, in compile_nodelist
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 518, in parse
+    raise self.error(token, e)
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 516, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 299, in do_extends
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 512, in parse
+    self.invalid_block_tag(token, command, parse_until)
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 577, in invalid_block_tag
+    raise self.error(
+django.template.exceptions.TemplateSyntaxError: Invalid block tag on line 2: 'loadcache'. Did you forget to register or load this tag?
+2025-12-23 17:45:48 [ERROR] django.request: Internal Server Error: /en/myauth/about-me/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 510, in parse
+    compile_func = self.tags[command]
+                   ~~~~~~~~~^^^^^^^^^
+KeyError: 'loadcache'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 220, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 90, in rendered_content
+    template = self.resolve_template(self.template_name)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 72, in resolve_template
+    return select_template(template, using=self.using)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader.py", line 42, in select_template
+    return engine.get_template(template_name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/backends/django.py", line 79, in get_template
+    return Template(self.engine.get_template(template_name), self)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/engine.py", line 177, in get_template
+    template, origin = self.find_template(template_name)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loaders/cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loaders/base.py", line 28, in get_template
+    return Template(
+           ^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 196, in compile_nodelist
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 518, in parse
+    raise self.error(token, e)
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 516, in parse
+    compiled_result = compile_func(self, token)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 299, in do_extends
+    nodelist = parser.parse()
+               ^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 512, in parse
+    self.invalid_block_tag(token, command, parse_until)
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 577, in invalid_block_tag
+    raise self.error(
+django.template.exceptions.TemplateSyntaxError: Invalid block tag on line 2: 'loadcache'. Did you forget to register or load this tag?
+2025-12-23 18:20:38 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/Django_Cache/mysite/shopapp/views.py changed, reloading.
+2025-12-23 18:20:39 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-23 18:20:59 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-23 18:21:59 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-23 18:22:01 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-23 18:22:02 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-23 18:22:03 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-23 18:22:11 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-23 18:32:59 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/Django_Cache/mysite/mysite/settings.py changed, reloading.
+2025-12-24 03:38:37 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-24 03:42:18 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/Django_Cache/mysite/shopapp/views.py changed, reloading.
+2025-12-24 03:42:21 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-24 03:42:43 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/Django_Cache/mysite/shopapp/views.py changed, reloading.
+2025-12-24 03:42:44 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-24 04:01:43 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/Django_Cache/mysite/shopapp/urls.py changed, reloading.
+2025-12-24 04:01:46 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-24 04:03:48 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-24 04:05:01 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/Django_Cache/mysite/mysite/settings.py changed, reloading.
+2025-12-24 04:05:01 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-24 04:06:37 [ERROR] django.request: Internal Server Error: /en/shop/users/1/orders/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/backends/django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 171, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/test/utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 134, in render
+    compiled_parent = self.get_parent(context)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 131, in get_parent
+    return self.find_template(parent, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 109, in find_template
+    template, origin = context.template.engine.find_template(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/engine.py", line 163, in find_template
+    raise TemplateDoesNotExist(name, tried=tried)
+django.template.exceptions.TemplateDoesNotExist: base.html
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 220, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/backends/django.py", line 109, in render
+    reraise(exc, self.backend)
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/backends/django.py", line 130, in reraise
+    raise new from exc
+django.template.exceptions.TemplateDoesNotExist: base.html
+2025-12-24 04:20:02 [INFO] shopapp.views: Randering shop index
+2025-12-24 04:20:40 [WARNING] django.request: Not Found: /en/shop/users/2orders/
+2025-12-24 04:20:42 [WARNING] django.request: Not Found: /en/shop/users/2orders/
+2025-12-24 04:20:46 [WARNING] django.request: Not Found: /shop/users/2orders/
+2025-12-24 04:21:28 [INFO] shopapp.views: Randering shop index
+2025-12-24 04:22:45 [WARNING] django.request: Not Found: /shop/users/3/products
+2025-12-24 04:22:49 [WARNING] django.request: Not Found: /shop/users/3/products
+2025-12-24 04:23:06 [WARNING] django.request: Not Found: /shop/users/4/products
+2025-12-24 04:23:10 [WARNING] django.request: Not Found: /shop/users/4/products
+2025-12-24 04:31:44 [ERROR] django.request: Internal Server Error: /media/avatars/user_3_avatar/avatar_2.jpeg
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/debug_toolbar/middleware.py", line 137, in __call__
+    response = toolbar.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/debug_toolbar/panels/__init__.py", line 230, in process_request
+    return self.get_response(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/debug_toolbar/panels/__init__.py", line 230, in process_request
+    return self.get_response(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/debug_toolbar/panels/timer.py", line 67, in process_request
+    return super().process_request(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/debug_toolbar/panels/__init__.py", line 230, in process_request
+    return self.get_response(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/debug_toolbar/panels/__init__.py", line 230, in process_request
+    return self.get_response(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/debug_toolbar/panels/headers.py", line 48, in process_request
+    return super().process_request(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/debug_toolbar/panels/__init__.py", line 230, in process_request
+    return self.get_response(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/debug_toolbar/panels/__init__.py", line 230, in process_request
+    return self.get_response(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/debug_toolbar/panels/__init__.py", line 230, in process_request
+    return self.get_response(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  [Previous line repeated 6 more times]
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/debug_toolbar/panels/profiling.py", line 163, in process_request
+    return self.profiler.runcall(super().process_request, request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/cProfile.py", line 109, in runcall
+    self.enable()
+ValueError: Another profiling tool is already active
+2025-12-24 04:34:27 [INFO] shopapp.views: Randering shop index
+2025-12-24 04:35:47 [INFO] shopapp.views: Randering shop index
+2025-12-24 04:36:04 [WARNING] django.request: Not Found: /myauth/
+2025-12-24 04:36:41 [INFO] shopapp.views: Randering shop index
+2025-12-24 04:39:46 [ERROR] django.request: Internal Server Error: /en/shop/users/1/orders/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 220, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/backends/django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 171, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/test/utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/test/utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/defaulttags.py", line 480, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/urls/base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/urls/resolvers.py", line 831, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'userlist' not found. 'userlist' is not a valid view function or pattern name.
+2025-12-24 05:01:51 [INFO] shopapp.views: Randering shop index
+2025-12-24 05:06:00 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/Django_Cache/mysite/shopapp/views.py changed, reloading.
+2025-12-24 05:06:05 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-24 05:06:38 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/Django_Cache/mysite/shopapp/views.py changed, reloading.
+2025-12-24 05:06:40 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-24 05:07:31 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/Django_Cache/mysite/shopapp/urls.py changed, reloading.
+2025-12-24 05:07:33 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-24 05:08:51 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/Django_Cache/mysite/mysite/settings.py changed, reloading.
+2025-12-24 05:08:52 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-24 05:09:28 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:09:52 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:10:09 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:10:50 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:10:52 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:11:47 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:12:09 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:12:15 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:12:20 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:19:42 [INFO] django.utils.autoreload: /home/igor/PycharmProjects/python_django/Django_Cache/mysite/shopapp/views.py changed, reloading.
+2025-12-24 05:19:44 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-24 05:19:47 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:19:49 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:19:52 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:19:53 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:19:53 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:20:01 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:20:08 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:20:13 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:20:19 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:23:46 [ERROR] django.request: Internal Server Error: /en/shop/users/1/orders/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 220, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/backends/django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 171, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/test/utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/test/utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/defaulttags.py", line 480, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/urls/base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/urls/resolvers.py", line 831, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'user_orders_export' with no arguments not found. 1 pattern(s) tried: ['en/shop/users/(?P<user_id>[0-9]+)/orders/export/\\Z']
+2025-12-24 05:23:49 [ERROR] django.request: Internal Server Error: /en/shop/users/1/orders/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 220, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/backends/django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 171, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/test/utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/test/utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/defaulttags.py", line 480, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/urls/base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/urls/resolvers.py", line 831, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'user_orders_export' with no arguments not found. 1 pattern(s) tried: ['en/shop/users/(?P<user_id>[0-9]+)/orders/export/\\Z']
+2025-12-24 05:24:51 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:25:03 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:25:18 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:26:10 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:26:11 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:26:14 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:26:15 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:26:18 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:26:30 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:26:42 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:27:10 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:27:42 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:27:48 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:28:03 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:28:27 [INFO] shopapp.views: Randering shop index
+2025-12-24 05:28:35 [INFO] shopapp.views: Randering shop index
+2025-12-24 05:28:36 [INFO] shopapp.views: Randering shop index
+2025-12-24 05:28:36 [INFO] shopapp.views: Randering shop index
+2025-12-24 05:28:36 [INFO] shopapp.views: Randering shop index
+2025-12-24 05:28:36 [INFO] shopapp.views: Randering shop index
+2025-12-24 05:31:25 [INFO] shopapp.views: Randering shop index
+2025-12-24 05:31:30 [ERROR] django.request: Internal Server Error: /en/shop/orders/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 220, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/backends/django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 171, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/test/utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/test/utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/defaulttags.py", line 480, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/urls/base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/urls/resolvers.py", line 831, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'shopindex' not found. 'shopindex' is not a valid view function or pattern name.
+2025-12-24 05:31:33 [ERROR] django.request: Internal Server Error: /en/shop/orders/
+Traceback (most recent call last):
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/core/handlers/base.py", line 220, in _get_response
+    response = response.render()
+               ^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 114, in render
+    self.content = self.rendered_content
+                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/response.py", line 92, in rendered_content
+    return template.render(context, self._request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/backends/django.py", line 107, in render
+    return self.template.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 171, in render
+    return self._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/test/utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/test/utils.py", line 114, in instrumented_test_render
+    return self.nodelist.render(context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 1016, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/base.py", line 977, in render_annotated
+    return self.render(context)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/template/defaulttags.py", line 480, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/urls/base.py", line 98, in reverse
+    resolved_url = resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/igor/PycharmProjects/python_django/.venv/lib/python3.12/site-packages/django/urls/resolvers.py", line 831, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'shopindex' not found. 'shopindex' is not a valid view function or pattern name.
+2025-12-24 05:32:31 [INFO] shopapp.views: Randering shop index
+2025-12-24 05:34:42 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:34:54 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-24 05:35:02 [WARNING] django.request: Not Found: /favicon.ico
+2025-12-25 05:49:07 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-25 05:49:40 [INFO] django.utils.autoreload: Watching for file changes with StatReloader

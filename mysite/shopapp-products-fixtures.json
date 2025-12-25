@@ -1,0 +1,212 @@
+[
+  {
+    "model": "shopapp.product",
+    "pk": 1,
+    "fields": {
+      "name": "Laptop (new)",
+      "description": "Lorem ipsum dolor sit amet NEW!!!. This is not a Desktop!",
+      "price": "2999.00",
+      "discount": 10,
+      "created_at": "2025-12-04T05:38:15.385Z",
+      "created_by": 1,
+      "archived": false,
+      "preview": ""
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 2,
+    "fields": {
+      "name": "Desktop",
+      "description": "It is very smart!",
+      "price": "2599.00",
+      "discount": 10,
+      "created_at": "2025-12-04T05:38:15.385Z",
+      "created_by": 1,
+      "archived": false,
+      "preview": "products/product_2/preview/desktop_1.jpeg"
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 4,
+    "fields": {
+      "name": "Tablet",
+      "description": "Great tablet",
+      "price": "1234.00",
+      "discount": 13,
+      "created_at": "2025-12-07T11:18:09.514Z",
+      "created_by": 1,
+      "archived": false,
+      "preview": ""
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 6,
+    "fields": {
+      "name": "Phone 3",
+      "description": "good Phone 3",
+      "price": "999.42",
+      "discount": 12,
+      "created_at": "2025-12-07T14:00:16.028Z",
+      "created_by": 1,
+      "archived": false,
+      "preview": ""
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 7,
+    "fields": {
+      "name": "Tablet 2",
+      "description": "A new tablet",
+      "price": "1500.00",
+      "discount": 15,
+      "created_at": "2025-12-07T14:02:10.798Z",
+      "created_by": 1,
+      "archived": false,
+      "preview": ""
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 8,
+    "fields": {
+      "name": "Printer",
+      "description": "Best fast printer",
+      "price": "1000.00",
+      "discount": 40,
+      "created_at": "2025-12-07T16:18:59.965Z",
+      "created_by": 1,
+      "archived": false,
+      "preview": ""
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 10,
+    "fields": {
+      "name": "Xboxffffffff",
+      "description": "To play gamesssadda",
+      "price": "949.00",
+      "discount": 13,
+      "created_at": "2025-12-10T15:32:30.844Z",
+      "created_by": 1,
+      "archived": false,
+      "preview": ""
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 11,
+    "fields": {
+      "name": "NEW Desktop",
+      "description": "New desktop powerful",
+      "price": "3000.00",
+      "discount": 5,
+      "created_at": "2025-12-10T15:51:10.505Z",
+      "created_by": 1,
+      "archived": false,
+      "preview": ""
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 12,
+    "fields": {
+      "name": "TV",
+      "description": "New TV",
+      "price": "1500.00",
+      "discount": 5,
+      "created_at": "2025-12-12T13:33:47.353Z",
+      "created_by": 3,
+      "archived": false,
+      "preview": ""
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 13,
+    "fields": {
+      "name": "New TV",
+      "description": "Good TV good price",
+      "price": "2000.00",
+      "discount": 10,
+      "created_at": "2025-12-12T13:38:21.452Z",
+      "created_by": 2,
+      "archived": false,
+      "preview": ""
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 14,
+    "fields": {
+      "name": "Smartfone",
+      "description": "Good smartfone lorem ipsum",
+      "price": "987.00",
+      "discount": 25,
+      "created_at": "2025-12-14T20:37:03.098Z",
+      "created_by": 1,
+      "archived": false,
+      "preview": ""
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 15,
+    "fields": {
+      "name": "Headphones",
+      "description": "New headphones for you (too old)",
+      "price": "199.99",
+      "discount": 10,
+      "created_at": "2025-12-16T14:03:32.336Z",
+      "created_by": null,
+      "archived": true,
+      "preview": "products/product_15/preview/headphones_1.jpeg"
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 16,
+    "fields": {
+      "name": "Smartphone 1",
+      "description": "",
+      "price": "199.00",
+      "discount": 10,
+      "created_at": "2025-12-19T01:49:05.482Z",
+      "created_by": null,
+      "archived": false,
+      "preview": ""
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 17,
+    "fields": {
+      "name": "Smartphone 2",
+      "description": "",
+      "price": "299.00",
+      "discount": 10,
+      "created_at": "2025-12-19T01:49:05.482Z",
+      "created_by": null,
+      "archived": false,
+      "preview": ""
+    }
+  },
+  {
+    "model": "shopapp.product",
+    "pk": 18,
+    "fields": {
+      "name": "Smartphone 1",
+      "description": "",
+      "price": "399.00",
+      "discount": 10,
+      "created_at": "2025-12-19T01:49:05.482Z",
+      "created_by": null,
+      "archived": false,
+      "preview": ""
+    }
+  }
+]

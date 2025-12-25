@@ -1,0 +1,19 @@
+{% extends 'shopapp/base.html' %}
+
+{% block title %}
+    Create order
+{% endblock %}
+
+{% block body %}
+    <h1>Create a new order</h1>
+    <div>
+        <form method="post" class="mt-4">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <div class="d-flex gap-2">
+                <button type="submit" class="btn btn-primary">Create</button>
+                <button type="button" class="btn btn-secondary" onclick="window.location.href='{% url 'shopapp:orders_list' %}'">Cancel</button>
+            </div>
+        </form>
+    </div>
+{% endblock %}

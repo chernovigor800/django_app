@@ -1,0 +1,97 @@
+{% extends 'shopapp/base.html' %}
+{% load cache %}
+{% block title %}{{ owner.username }} - Orders{% endblock %}
+
+{% block body %}
+<div class="container mt-4">
+
+    <div class="row mb-5">
+        <div class="col-12">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2>
+                    {% if total_orders > 0 %}
+                        User <strong class="text-primary fs-3">{{ owner.first_name|default:owner.username }}</strong>
+                        made {{ total_orders }} order{{ total_orders|pluralize:"s" }}
+                    {% else %}
+                        User <strong class="text-primary fs-3">{{ owner.first_name|default:owner.username }}</strong>
+                        has no orders yet
+                    {% endif %}
+                </h2>
+                <a href="{% url 'shopapp:index' %}" class="btn btn-outline-secondary d-block mb-2">
+                    To home page
+                </a>
+                <br>
+                <a href="{% url 'myauth:userslist' %}" class="btn btn-outline-secondary d-block">
+                    To userlist page
+                </a>
+                <br>
+                <a href="{% url 'shopapp:user_orders_export' owner.pk %}" class="btn btn-outline-secondary d-block">
+                    Export orders JSON
+                </a>
+
+            </div>
+        </div>
+    </div>
+
+    <hr>
+
+    {% if orders %}
+
+        {% cache 300 "user_orders" owner.id %}
+            {% for order in orders %}
+
+                {% if not forloop.first %}
+                    <div class="row mb-4">
+                        <div class="col-12">
+                            <hr class="border-2 border-primary opacity-50 my-0">
+                        </div>
+                    </div>
+                {% endif %}
+
+
+                <div class="row mb-3">
+                    <div class="col-12">
+                        <div class="card border-0 shadow-sm">
+                            <div class="card-body py-4">
+                                <div class="row align-items-center">
+                                    <div class="col-md-3">
+                                        <h5 class="mb-1 fw-bold">Order #{{ order.id }}</h5>
+                                        <small class="text-muted">{{ order.created_at|date:"M d, Y H:i" }}</small>
+                                    </div>
+                                    <div class="col-md-5">
+                                        <h6 class="mb-2">📍 {{ order.delivery_adress }}</h6>
+                                        {% if order.promocode %}
+                                            <span class="badge bg-warning text-dark fs-6 px-3 py-2">{{ order.promocode }}</span>
+                                        {% endif %}
+                                    </div>
+                                    <div class="col-md-4 text-md-end">
+                                        <h5 class="text-primary mb-2">{{ order.products.count }} product{{ order.products.count|pluralize }}</h5>
+                                        <div>
+                                            {% for product in order.products.all %}
+                                                <span class="badge bg-info text-dark me-1 mb-1">{{ product.name }}</span>{% if not forloop.last %}, {% endif %}
+                                            {% endfor %}
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            {% endfor %}
+        {% endcache %}
+    {% else %}
+
+        <div class="row">
+            <div class="col-12">
+                <div class="alert alert-info text-center py-5">
+                    <h4>No Orders</h4>
+                    <p class="lead">User <strong>{{ owner.username }}</strong> has no orders yet.</p>
+                </div>
+            </div>
+        </div>
+    {% endif %}
+</div>
+
+<hr>
+
+{% endblock %}

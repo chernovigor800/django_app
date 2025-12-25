@@ -1,0 +1,5 @@
+delivery_adress,promocode,user_id,created_at,product_ids
+"ul Bolshaya, d 17",PROMO9,1,2025-12-22T14:00:00,"1,6"
+"ul Malaya, d 11",SALE10,2,2025-12-22T15:30:00,1
+"pr Lenina, d 5, korp 2",DISCOUNT999,3,2025-12-22T16:45:00,"2,4,8"
+

@@ -1,0 +1,56 @@
+{% extends 'myauth/base.html' %}
+{% block title %}Users{% endblock %}
+
+{% block body %}
+<h1>All Users ({{ users|length }})</h1>
+<hr>
+<div class="row">
+    {% for user in users %}
+    <div class="col-md-4 mb-4">
+
+        <div class="card h-100">
+            {% if user.profile.avatar %}
+                <img src="{{ user.profile.avatar.url }}" class="card-img-top"
+                     style="height: 200px; object-fit: cover;" alt="{{ user.username }}">
+            {% else %}
+                <div class="card-img-top bg-secondary d-flex align-items-center justify-content-center"
+                     style="height: 200px;">
+                    <span class="text-white text-center px-2">Аватар еще не загружен!</span>
+                </div>
+            {% endif %}
+
+            <div class="card-body">
+
+                <h6 class="text-muted mb-1">ID: {{ user.pk }}</h6>
+
+
+                <h5 class="card-title">{{ user.first_name }} {{ user.last_name|default:"" }}</h5>
+
+
+                <p class="card-text">
+                    <a href="{% url 'myauth:user_profile' user.pk %}" class="text-decoration-none">
+                        {{ user.username }}
+                    </a>
+                </p>
+                <p class="card-text">
+                    <a href="{% url 'shopapp:user_orders' user.pk %}" class="text-decoration-none">
+                        К заказам пользователя {{ user.username }}
+                    </a>
+                </p>
+
+            </div>
+            <hr>
+        </div>
+    </div>
+    {% empty %}
+    <div class="col-12">
+        <p class="text-center">No users found.</p>
+    </div>
+    {% endfor %}
+</div>
+<div>
+    <a href="{% url 'shopapp:index' %}" class="btn btn-outline-secondary">
+        На главную страницу нашего Django-приложения
+    </a>
+</div>
+{% endblock %}
