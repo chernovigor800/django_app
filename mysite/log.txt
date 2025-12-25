@@ -1997,3 +1997,4 @@ django.urls.exceptions.NoReverseMatch: Reverse for 'shopindex' not found. 'shopi
 2025-12-24 05:35:02 [WARNING] django.request: Not Found: /favicon.ico
 2025-12-25 05:49:07 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
 2025-12-25 05:49:40 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
+2025-12-25 11:10:53 [INFO] django.utils.autoreload: Watching for file changes with StatReloader
