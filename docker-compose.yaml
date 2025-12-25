@@ -3,17 +3,28 @@ services:
     build:
       dockerfile: ./Dockerfile
     command:
-      - "python"
-      - "manage.py"
-      - "runserver"
+      - "gunicorn"
+      - "mysite.wsgi:application"
+      - "--bind"
       - "0.0.0.0:8080"
+      - "--workers"
+      - "3"
+      - "--worker-class"
+      - "sync"
+      - "--timeout"
+      - "120"
     ports:
       - "8000:8080"
     logging:
       driver: loki
       options:
-        loki-url: "http://localhost:3100/loki/api/v1/push"
-#        loki-url: "http://host.docker.internal:3100/loki/api/v1/push"
+        loki-url: "http://loki:3100/loki/api/v1/push"
+    restart: always
+    env_file:
+      - .env
+    volumes:
+      - ./mysite/database:/app/database  # ✅ БД!
+      - ./mysite/log.txt:/app/mysite/log.txt  # Логи!
 
   grafana:
     image: grafana/grafana:12.0.0
@@ -22,6 +33,8 @@ services:
       - GF_AUTH_ANONYMOUS_ORG_ROLE=Admin
     ports:
       - "3000:3000"
+    depends_on:
+      - loki
 
   loki:
     image: grafana/loki:3.6.3

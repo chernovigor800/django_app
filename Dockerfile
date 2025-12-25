@@ -13,4 +13,4 @@ COPY mysite .
 
 EXPOSE 8080
 
-CMD ["python", "manage.py", "runserver", "0.0.0.0:8080"]
+CMD ["gunicorn", "mysite.wsgi:application", "--bind", "0.0.0.0:8080"]

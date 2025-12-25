@@ -10,7 +10,9 @@ For the full list of settings and their values, see
 https://docs.djangoproject.com/en/5.2/ref/settings/
 """
 
+from os import getenv
 from pathlib import Path
+import logging.config
 
 from django.conf.global_settings import LOGIN_REDIRECT_URL, MEDIA_URL, LOGGING, INTERNAL_IPS, CACHE_MIDDLEWARE_SECONDS
 from django.urls import reverse_lazy
@@ -19,23 +21,28 @@ from django.utils.translation import gettext_lazy as _
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
-
+DATABASE_DIR = BASE_DIR / "database"
+DATABASE_DIR.mkdir(exist_ok=True)
 
 # Quick-start development settings - unsuitable for production
 # See https://docs.djangoproject.com/en/5.2/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-)=9m^bb^-7ww0pnaay!z24w&8h27g!up9-%lm3c*2iiy@u3d*7'
+SECRET_KEY = getenv(
+    "DJANGO_SECRET_KEY",
+    'django-insecure-)=9m^bb^-7ww0pnaay!z24w&8h27g!up9-%lm3c*2iiy@u3d*7'
+)
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = getenv("DJANGO_DEBUG", "1")
 
 ALLOWED_HOSTS = [
-    '*',
-    # "0.0.0.0",
-    # "127.0.0.1",
-]
+    "0.0.0.0",
+    "127.0.0.1",
+] + getenv("DJANGO_ALLOWED_HOSTS", "").split(",")
+
 INTERNAL_IPS = [
+    "0.0.0.0",
     "127.0.0.1",
 ]
 
@@ -115,7 +122,7 @@ WSGI_APPLICATION = 'mysite.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'db.sqlite3',
+        'NAME': DATABASE_DIR / 'db.sqlite3',
     }
 }
 
@@ -210,10 +217,10 @@ SPECTACULAR_SETTINGS = {
 }
 
 LOGFILE_NAME = BASE_DIR / 'log.txt'
-# LOGFILE_SIZE = 400
 LOGFILE_SIZE = 1 * 1024 * 1024
 LGFILE_COUNT = 3
 
+LOGLEVEL = getenv("DJANGO_LOGLEVEL", "info").upper()
 
 LOGGING = {
     'version': 1,
@@ -223,27 +230,32 @@ LOGGING = {
             'format': '%(asctime)s [%(levelname)s] %(name)s: %(message)s',
             'datefmt': '%Y-%m-%d %H:%M:%S',
         },
+        'console': {  # Из второй части (исправлена опечатка)
+            'format': "%(asctime)s %(levelname)s [%(name)s:%(lineno)s] %(module)s %(message)s",
+        },
     },
     'handlers': {
         'console': {
             'class': 'logging.StreamHandler',
-            'formatter': 'verbose',
+            'formatter': 'console',  # Используем новый formatter
+            'level': LOGLEVEL,       # Динамический уровень из второй части
         },
         'logfile': {
-            # 'class': 'logging.handlers.TimedRotatingFileHandler',
             'class': 'logging.handlers.RotatingFileHandler',
-            'filename': LOGFILE_NAME,
+            'filename': str(LOGFILE_NAME),
             'maxBytes': LOGFILE_SIZE,
             'backupCount': LGFILE_COUNT,
             'formatter': 'verbose',
         },
     },
     'root': {
-        'handlers': [
-            'console',
-            'logfile',
-        ],
-        'level': 'INFO',
+        'handlers': ['console', 'logfile'],
+        'level': LOGLEVEL,  # Из второй части
+    },
+    'loggers': {  # loggers из второй части
+        '': {
+            'level': LOGLEVEL,
+            'handlers': ['console'],
+        },
     },
 }
-
